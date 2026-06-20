@@ -1,0 +1,20 @@
+# Large model and dataset files — stored on HuggingFace Hub instead
+raft_model/
+raft_checkpoints/
+raft_data/pubmedqa/
+raft_data/medqa/
+raft_data/medmcqa/
+*.safetensors
+
+# WandB logs
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.log
